@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="shortcut icon" href="img/favicon.ico" type="image/x-icon">
+</head>
+
+<body>
+
+    <h1>Tags modernos</h1>
+
+    <img src="Captura.PNG" alt="">
+
+    <div>Esto es una etiqueta DIV de proposito general Esto es una etiqueta DIV de proposito general Esto es una
+        etiqueta DIV de proposito general Esto es una etiqueta DIV de proposito general Esto es una etiqueta DIV de
+        proposito general </div>
+
+    <div class="card">
+        <h2>Título del producto</h2>
+        <p>Descripción breve del producto.</p>
+    </div>
+
+    <span>Span de proposito general #1</span>
+    <span>Span de proposito general #2</span>
+    <span>Span de proposito general #3</span>
+
+
+
+    <h2>Super Oferta <mark>40% OFF</mark></h2>
+
+    <p>
+        Lorem ipsum dolor sit amet <mark>Lorem, ipsum dolor.</mark> consectetur adipisicing elit. Sed eveniet rerum quod
+        hic, maiores nulla <span>Lorem ipsum.</span> dignissimos vitae animi ullam nobis libero. Optio explicabo quam
+        sed saepe. Minus nostrum temporibus doloribus.
+    </p>
+
+    <details>
+
+        <summary>Etiqueta Details</summary>
+
+        <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Natus, nobis? Labore nulla, temporibus iste laborum
+            quo eveniet. Impedit minima cupiditate tempore expedita ducimus. Eius nostrum asperiores ullam quia animi
+            ipsum.</p>
+
+    </details>
+
+    <!-- HTML -->
+
+    <button id="btn-abrir">Mostrar Aviso</button>
+
+    <dialog id="mi-modal">
+        <h2>¡Confirmación Requerida!</h2>
+        <p>Este es un diálogo nativo, usa ESC para cerrar.</p>
+        <!-- Usaremos el atributo autofocus para que el foco vaya aquí -->
+        <button id="btn-cerrar" autofocus>Entendido</button>
+    </dialog>
+
+
+    <script>
+        // JavaScript
+
+        const btnAbrir = document.getElementById("btn-abrir");
+        const modalM1 = document.getElementById("mi-modal");
+        const btnCerrarM1 = document.getElementById("btn-cerrar");
+
+        btnAbrir.addEventListener("click", () => {
+            modalM1.showModal();
+        });
+
+        btnCerrarM1.addEventListener("click", () => {
+            modalM1.close();
+        });
+    </script>
+
+</body>
+
+</html>
